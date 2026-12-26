@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.bak
+boards/
+data/
+.DS_Store
+Thumbs.db
+*.kicad_prl
+# Internal development log; keep local, do not publish
+log.md
